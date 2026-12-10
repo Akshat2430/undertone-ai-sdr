@@ -1,0 +1,69 @@
+code: DE
+name: Germany
+status: draft
+reviewed_by: null
+default_language: en   # German strongly preferred for Mittelstand; pass --lang de
+
+culture_map:
+  communicating: 2
+  evaluating: 2      # direct
+  persuading: 2      # principles-first: explain the reasoning before the conclusion
+  leading: 5
+  deciding: 4        # consensual-leaning; decisions take time and involve several people
+  trusting: 3
+  disagreeing: 2
+  scheduling: 1
+
+outreach:
+  register: >-
+    Formal. "Sie" in German; "Dear Mr/Ms {last_name}" in English. Keep academic
+    titles (Dr., Prof.). Don't switch to first names unless they do.
+  greeting: "Dear {title} {last_name},"
+  opener: >-
+    Say who you are and why you are contacting this person specifically, in plain
+    factual terms. Reference the verified signal precisely, not as flattery.
+  structure: >-
+    Principles-first. State the problem and your approach or method before the
+    result, then the result with precise figures, then a concrete proposal.
+  length: >-
+    90 to 150 words. Longer than US norms is fine if every sentence carries
+    substance; padding is not.
+  proof: >-
+    Precise figures, the method behind them, and named references if available.
+    Comparable German or DACH companies help a lot.
+  cta: >-
+    A specific proposal: a 30-minute call with a stated agenda, ideally with two
+    concrete date options. Avoid vague "let's chat".
+  follow_up: One factual follow-up. Repeated chasing damages trust.
+  do:
+    - Be precise and reliable; accuracy is the persuasion.
+    - Mention how data is handled if your offer touches their data (GDPR).
+    - Name what you are NOT claiming as well as what you are.
+  dont:
+    - Hype, exclamation marks, emotional language.
+    - False familiarity or first names in the first message.
+    - Fake urgency.
+    - Vague claims without numbers.
+
+avoid_phrases:
+  - "game-changer"
+  - "revolutionary"
+  - "quick call"
+  - "!!"
+
+channels:
+  - {channel: linkedin, note: "Safer first touch given UWG; formal tone still applies."}
+  - {channel: warm_intro, note: "Strongest option. Ask a shared contact."}
+  - {channel: email, note: "High legal risk without prior or presumed consent; see compliance."}
+
+compliance:
+  cold_email_risk: high
+  summary: >-
+    §7 UWG treats advertising email without prior express consent as unreasonable
+    harassment, and German courts apply this to B2B as well. Cold email to German
+    businesses carries real risk of a cease-and-desist (Abmahnung). Prefer LinkedIn,
+    an introduction, or email only after an existing business contact. GDPR applies
+    to the personal data you process.
+  sources:
+    - "§7 UWG (Gesetz gegen den unlauteren Wettbewerb)"
+  disclaimer: Not legal advice. Verify before sending.

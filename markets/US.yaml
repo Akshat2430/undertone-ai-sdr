@@ -1,0 +1,57 @@
+code: US
+name: United States
+status: draft            # draft | reviewed
+reviewed_by: null
+default_language: en-US
+
+# Culture Map scales (Erin Meyer). 1 = left pole, 10 = right pole.
+# Placements are approximate starting points: correct them from experience.
+culture_map:
+  communicating: 1   # low-context (1) ... high-context (10)
+  evaluating: 5      # direct negative feedback (1) ... indirect (10)
+  persuading: 9      # principles-first (1) ... applications-first (10)
+  leading: 4         # egalitarian (1) ... hierarchical (10)
+  deciding: 7        # consensual (1) ... top-down (10)
+  trusting: 2        # task-based (1) ... relationship-based (10)
+  disagreeing: 4     # confrontational (1) ... avoids confrontation (10)
+  scheduling: 2      # linear time (1) ... flexible time (10)
+
+outreach:
+  register: Casual-professional. First names from the first message.
+  greeting: "Hi {first_name},"
+  opener: Lead with the reason you're writing to them now (the signal), in one line. No warm-up.
+  structure: Applications-first. Outcome or result before method. Problem, proof, ask.
+  length: 50 to 90 words for email. Short paragraphs, mobile-readable.
+  proof: A specific result with a number, ideally from a similar company.
+  cta: One low-friction ask (a short call or a yes/no question). Suggesting a time is fine.
+  follow_up: 2 to 3 short follow-ups over about two weeks is normal.
+  do:
+    - Make the relevance to their role explicit.
+    - Use concrete numbers.
+    - Keep one idea per message.
+  dont:
+    - Hype adjectives. They're tolerated here, but they still cost credibility.
+    - Long company introductions.
+    - Several asks in one message.
+
+avoid_phrases:
+  - "I hope this email finds you well"
+  - "game-changer"
+  - "revolutionary"
+  - "synergy"
+  - "just circling back"
+
+channels:   # ranked
+  - {channel: email, note: "Default B2B channel."}
+  - {channel: linkedin, note: "Good second touch; reference the email briefly."}
+
+compliance:
+  cold_email_risk: low
+  summary: >-
+    CAN-SPAM allows B2B cold email without prior consent, provided the message is
+    not deceptive, identifies the sender, includes a valid physical postal address,
+    and offers a working opt-out that is honoured promptly. Some states (for example
+    California) add privacy obligations for personal data.
+  sources:
+    - "FTC, CAN-SPAM Act: A Compliance Guide for Business"
+  disclaimer: Not legal advice. Verify before sending.

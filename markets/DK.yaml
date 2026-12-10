@@ -1,0 +1,63 @@
+code: DK
+name: Denmark
+status: draft
+reviewed_by: null
+default_language: en   # English is widely accepted in Danish business
+
+culture_map:
+  communicating: 2
+  evaluating: 3
+  persuading: 5
+  leading: 1         # among the most egalitarian business cultures
+  deciding: 2        # consensual: the team is consulted
+  trusting: 3
+  disagreeing: 4
+  scheduling: 2
+
+outreach:
+  register: >-
+    Informal and plain. First names always; titles carry little weight. Friendly
+    but not salesy.
+  greeting: "Hi {first_name},"
+  opener: State plainly why you're writing. No compliments, no build-up.
+  structure: Short and honest. What you noticed, what you do, why it might be relevant, a low-key ask.
+  length: 50 to 90 words. Brevity reads as respect.
+  proof: >-
+    One modest, concrete result. Self-promotion is strongly discounted
+    (Janteloven): let a fact or a peer reference do the work.
+  cta: >-
+    Low pressure, and easy to share with the team, because decisions are made
+    together: offer something they can forward, or a short conversation
+    "with whoever is relevant on your team".
+  follow_up: One follow-up. Silence is usually an answer.
+  do:
+    - Write to the person closest to the problem, not necessarily the most senior.
+    - Make it easy to bring colleagues in.
+    - Be modest; understate.
+  dont:
+    - Boasting, superlatives, "world-leading".
+    - Pressure tactics or urgency.
+    - Formal titles or deference to rank.
+
+avoid_phrases:
+  - "world-leading"
+  - "game-changer"
+  - "revolutionary"
+  - "exclusive opportunity"
+  - "!!"
+
+channels:
+  - {channel: linkedin, note: "Preferred cold channel given the consent rules for email."}
+  - {channel: warm_intro, note: "Very effective in a small, high-trust market."}
+  - {channel: email, note: "Needs prior consent, B2B included; see compliance."}
+
+compliance:
+  cold_email_risk: high
+  summary: >-
+    Denmark's Marketing Practices Act (§10) requires prior consent for electronic
+    marketing, and this applies to businesses as well as consumers. Unsolicited
+    cold marketing email is high risk. Prefer LinkedIn or an introduction. GDPR
+    applies to the personal data you process.
+  sources:
+    - "Danish Marketing Practices Act (Markedsføringsloven) §10"
+  disclaimer: Not legal advice. Verify before sending.

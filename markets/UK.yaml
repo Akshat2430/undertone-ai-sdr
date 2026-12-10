@@ -1,0 +1,60 @@
+code: UK
+name: United Kingdom
+status: draft
+reviewed_by: null
+default_language: en-GB
+
+culture_map:
+  communicating: 3   # low-context, but irony and understatement carry meaning
+  evaluating: 7      # indirect: "quite interesting" can mean "no"
+  persuading: 7
+  leading: 4
+  deciding: 5
+  trusting: 3
+  disagreeing: 7
+  scheduling: 3
+
+outreach:
+  register: Polite and understated. First names are usual in B2B; keep the courtesy.
+  greeting: "Hi {first_name},"
+  opener: >-
+    Name the reason for writing plainly and modestly. A light, self-aware line is
+    fine; manufactured enthusiasm is not.
+  structure: Applications-first, but softer than the US. Context, then a modest claim, then a polite ask.
+  length: 60 to 110 words.
+  proof: Understate it. "Helped X reduce Y by 18%" lands better than "massively transformed".
+  cta: >-
+    A tentative ask that's easy to decline ("Would a short call be useful?",
+    "Happy to send a one-pager if helpful").
+  follow_up: Two polite follow-ups at most. Persistence beyond that reads as pushy.
+  do:
+    - Use British spelling (organisation, optimise).
+    - Understate claims and let the numbers speak.
+    - Give them an easy way to say no.
+  dont:
+    - American superlatives. They read as naff and salesy.
+    - Fake urgency or scarcity.
+    - Over-familiarity ("Hey there!", lots of exclamation marks).
+
+avoid_phrases:
+  - "game-changer"
+  - "revolutionary"
+  - "crush it"
+  - "I hope this email finds you well"
+  - "!!"
+
+channels:
+  - {channel: email, note: "Fine for corporate addresses under PECR with a clear opt-out."}
+  - {channel: linkedin, note: "Works well; keep it as understated as the email."}
+
+compliance:
+  cold_email_risk: medium
+  summary: >-
+    Under PECR, unsolicited marketing email to corporate subscribers (companies,
+    LLPs, government bodies) is allowed without prior consent if you identify
+    yourself and give a simple opt-out. Sole traders and some partnerships count as
+    individuals and need consent. UK GDPR applies to the personal data you hold,
+    usually on a documented legitimate-interests basis.
+  sources:
+    - "ICO guidance on PECR and direct marketing"
+  disclaimer: Not legal advice. Verify before sending.

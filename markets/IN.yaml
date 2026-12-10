@@ -1,0 +1,86 @@
+code: IN
+name: India
+status: draft
+reviewed_by: null
+default_language: en-IN
+
+culture_map:
+  communicating: 7
+  evaluating: 7
+  persuading: 6
+  leading: 8         # hierarchical: seniority and titles matter
+  deciding: 8        # top-down: the senior decision-maker decides
+  trusting: 8        # relationship-based: who you know matters
+  disagreeing: 7
+  scheduling: 8      # flexible time
+
+# India is not one segment. Startups and new-economy tech behave much closer to
+# the US profile; large enterprises, PSUs and family businesses lean much further
+# towards hierarchy and relationships. Pass --segment to pick one.
+segments:
+  startup: >-
+    First names, direct and fast. Founders reply on LinkedIn and WhatsApp.
+    Indian customer proof matters more than global logos.
+  enterprise: >-
+    "Dear Mr/Ms {last_name}". Seniority matters: reach the decision-maker or be
+    introduced. Credentials, institutions and named relationships carry weight.
+    Expect several polite follow-ups before a reply.
+
+outreach:
+  register: >-
+    Respectful-professional. Startups: "Hi {first_name}". Enterprise or senior
+    leaders: "Dear Mr/Ms {last_name}" until they set a different tone.
+  greeting: "Hi {first_name},"
+  opener: >-
+    Set up credibility and connection before the pitch: a shared institution,
+    network, or relevant Indian-market experience, if verified. Then the reason
+    for writing.
+  structure: >-
+    Connection, credibility, relevance to their priorities, a soft ask. The
+    relationship is the product in the first message.
+  length: 70 to 120 words.
+  proof: >-
+    Indian customers and local results first; global logos second. Show you
+    understand the cost sensitivity: frame value as ROI.
+  cta: >-
+    Relationship-oriented: a short introductory conversation, or offering
+    something useful first. A direct meeting request to a senior leader works
+    better with a referral.
+  follow_up: >-
+    Several polite follow-ups are normal and expected; silence is often not a
+    no. Moving to WhatsApp is common once a connection exists, but not as a
+    cold first touch.
+  do:
+    - Reference mutual connections or institutions only if verified.
+    - Respect seniority; match the title of the person you write to.
+    - Show understanding of the Indian market specifically.
+  dont:
+    - Treat India as one market. Check the segment.
+    - Cold WhatsApp messages to people you haven't met.
+    - Copy US-style bluntness into an enterprise context.
+
+avoid_phrases:
+  - "game-changer"
+  - "revolutionary"
+  - "kindly do the needful"
+  - "I hope this email finds you well"
+
+channels:
+  - {channel: linkedin, note: "Strong for both startups and enterprise."}
+  - {channel: email, note: "Works, especially for enterprise; expect follow-ups."}
+  - {channel: warm_intro, note: "Very high value for enterprise and family businesses."}
+  - {channel: whatsapp, note: "Common after first contact. Not for cold outreach."}
+
+compliance:
+  cold_email_risk: medium
+  summary: >-
+    The Digital Personal Data Protection Act 2023 (with the DPDP Rules notified
+    in 2025) governs personal data processing, including names and email
+    addresses of individuals, and centres on notice and consent. There is no
+    CAN-SPAM-style B2B email statute; TRAI's commercial-communication rules
+    cover calls and SMS, not email. Phased DPDP obligations are still coming
+    into force, so check the current position.
+  sources:
+    - "Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025"
+    - "TRAI Telecom Commercial Communications Customer Preference Regulations"
+  disclaimer: Not legal advice. Verify before sending.

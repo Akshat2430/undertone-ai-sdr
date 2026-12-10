@@ -1,0 +1,68 @@
+code: JP
+name: Japan
+status: draft
+reviewed_by: null
+default_language: ja   # English cold outreach to traditional Japanese firms rarely works
+
+culture_map:
+  communicating: 10  # the most high-context culture on Meyer's scale
+  evaluating: 9
+  persuading: 5
+  leading: 9
+  deciding: 1        # consensual (ringi / nemawashi), even though hierarchical
+  trusting: 7
+  disagreeing: 9
+  scheduling: 1
+
+outreach:
+  register: >-
+    Formal business Japanese (keigo). Surname plus "-sama" (e.g. 田中様). Never
+    first names. Include the company name in the salutation.
+  greeting: "{company} {last_name}様"
+  opener: >-
+    Conventional opening for an unsolicited message ("突然のご連絡失礼いたします"),
+    then introduce yourself fully: company, role, and why you are contacting this
+    person.
+  structure: >-
+    Formal introduction, then the context and relevance to their company, a
+    modest description of what you offer, a polite request, and a formal close.
+    Indirect: suggest, don't push.
+  length: 200 to 400 Japanese characters. Formality adds length; that's expected.
+  proof: >-
+    Japanese customer cases matter far more than global logos. Offer materials
+    they can circulate internally.
+  cta: >-
+    Ask whether you may send information, or request a short opportunity to
+    introduce your company ("情報提供の機会をいただけますと幸いです"). Material
+    that supports internal consensus (nemawashi) beats a meeting push.
+  follow_up: One courteous follow-up. Decisions are slow and collective.
+  do:
+    - Expect several stakeholders; make it easy to circulate internally.
+    - Use an introducer or partner if at all possible.
+    - Sign off with full contact details (company, address, phone).
+  dont:
+    - First names, casual tone, emoji.
+    - Direct pressure or deadlines.
+    - Literal translations of US-style copy.
+
+avoid_phrases:
+  - "game-changer"
+  - "revolutionary"
+
+channels:
+  - {channel: warm_intro, note: "By far the most effective route."}
+  - {channel: email, note: "Allowed to publicly listed business addresses with conditions; see compliance."}
+  - {channel: linkedin, note: "Lower adoption than in Western markets."}
+
+compliance:
+  cold_email_risk: medium
+  summary: >-
+    The Act on Regulation of Transmission of Specified Electronic Mail is opt-in
+    by default. One exception covers addresses that the recipient has published
+    for business purposes, unless they state they refuse advertising. Messages
+    must show the sender's name and address and a way to opt out. APPI governs
+    the personal data itself.
+  sources:
+    - "Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法)"
+    - "Act on the Protection of Personal Information (APPI)"
+  disclaimer: Not legal advice. Verify before sending.
