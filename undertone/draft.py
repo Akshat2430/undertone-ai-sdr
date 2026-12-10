@@ -19,6 +19,8 @@ Hard rules:
 - Prefer FRESH claims. A BACKGROUND claim can be the reason for writing if it is still the most relevant
   thing, as long as the message is accurate about when it happened.
 - If the prospect's name is unknown, use the placeholder [first name] or [last name]; never invent one.
+- Never invent the sender's availability. Where the profile wants concrete meeting times, write placeholders
+  such as [date 1] and [date 2] for the sender to fill in.
 - No numbers, customer names, or results that are not in the claims or the OFFER.
 - No invented mutual connections, shared history, or compliments.
 - If no claim gives a genuine reason to write to this person now, write a shorter, honest message that
@@ -45,9 +47,9 @@ def _claims_block(claims: list[Claim]) -> str:
     return "\n".join(out)
 
 
-def write_draft(client, *, profile: dict, claims: list[Claim], company_summary: str, offer: str,
-                prospect: str, language: str | None, channel: str | None, segment: str | None,
-                usage: Usage) -> Draft:
+def build_request(*, profile: dict, claims: list[Claim], company_summary: str, offer: str, prospect: str,
+                  language: str | None, channel: str | None, segment: str | None) -> tuple[str, str]:
+    """(system, user) for drafting. Shared by the API path and the Claude Code skill."""
     system = DRAFT_SYSTEM.format(profile=markets.as_prompt(profile, segment))
     user = (
         f"PROSPECT:\n{prospect}\n\nCOMPANY SUMMARY:\n{company_summary}\n\n"
@@ -55,6 +57,14 @@ def write_draft(client, *, profile: dict, claims: list[Claim], company_summary: 
         f"Language: {language or profile['default_language']}\n"
         f"Channel: {channel or 'choose from the profile'}"
     )
+    return system, user
+
+
+def write_draft(client, *, profile: dict, claims: list[Claim], company_summary: str, offer: str,
+                prospect: str, language: str | None, channel: str | None, segment: str | None,
+                usage: Usage) -> Draft:
+    system, user = build_request(profile=profile, claims=claims, company_summary=company_summary, offer=offer,
+                                 prospect=prospect, language=language, channel=channel, segment=segment)
     response = client.beta.messages.parse(
         model=MODEL, max_tokens=16000, system=system,
         messages=[{"role": "user", "content": user}],

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Runs undertone from anywhere. On first use, creates a private virtualenv next to this script.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+VENV="$ROOT/.venv"
+if [ ! -x "$VENV/bin/python" ]; then
+  command -v python3 >/dev/null || { echo "undertone needs python3 (3.12+)." >&2; exit 1; }
+  echo "undertone: first run, installing dependencies (about 30 seconds)..." >&2
+  python3 -m venv "$VENV"
+  "$VENV/bin/pip" install -q --disable-pip-version-check -r "$ROOT/requirements.txt" >&2
+fi
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec "$VENV/bin/python" -m undertone "$@"

@@ -1,0 +1,17 @@
+{
+  "name": "undertone-ai-sdr",
+  "description": "undertone: the AI SDR that checks its facts and reads the room.",
+  "owner": {
+    "name": "Akshat Kharbanda",
+    "url": "https://akshatkharbanda.com"
+  },
+  "plugins": [
+    {
+      "name": "undertone",
+      "source": "./",
+      "description": "The AI SDR that checks its facts and reads the room: source-verified, culture-aware cold outreach drafts. Never sends.",
+      "version": "0.2.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 [project]
 name = "undertone"
-version = "0.1.0"
+version = "0.2.0"
 description = "Cold outreach that checks its facts and reads the room: source-verified, culture-aware B2B drafts."
 readme = "README.md"
 requires-python = ">=3.12"

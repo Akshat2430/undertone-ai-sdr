@@ -17,7 +17,7 @@ TOOLS = [
 ]
 MAX_CONTINUATIONS = 8
 
-RESEARCH_SYSTEM = """\
+RESEARCH_RULES = """\
 You research one B2B account so that a person can write a short, accurate first message to someone there.
 Accuracy matters more than volume: one wrong fact in a cold message costs all credibility.
 
@@ -34,7 +34,10 @@ Sourcing rules:
   when the primary source isn't available.
 - Avoid LinkedIn, Crunchbase and other login-walled pages as sources where an open page says the same thing.
 - Fetch the page before you quote it, so the quote is copied from the page itself.
+- Each quote is checked later by code that fetches the page and searches for it. A paraphrase fails that check
+  and the fact is thrown away. Copy the words exactly."""
 
+FACTS_FORMAT = """\
 Finish with a FACTS list. One fact per entry, in exactly this shape:
 FACT: <one specific, checkable statement>
 CATEGORY: company | person | signal | market
@@ -44,6 +47,8 @@ DATE: <publication date YYYY-MM-DD if shown, else unknown>
 
 Then a GAPS list: what you looked for and could not find or confirm.
 Include 6-15 facts. Only include facts you have a URL and a verbatim quote for."""
+
+RESEARCH_SYSTEM = RESEARCH_RULES + "\n\n" + FACTS_FORMAT
 
 EXTRACT_SYSTEM = """\
 Convert research notes into structured claims. Copy, do not improve:

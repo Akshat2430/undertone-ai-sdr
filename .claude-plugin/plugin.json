@@ -1,0 +1,13 @@
+{
+  "name": "undertone",
+  "description": "The AI SDR that checks its facts and reads the room. Researches an account, verifies every claim against its source with plain code, and drafts first-touch outreach adapted to the prospect's business culture (US, UK, DE, DK, IN, JP). Never sends anything.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Akshat Kharbanda",
+    "url": "https://akshatkharbanda.com"
+  },
+  "homepage": "https://github.com/Akshat2430/undertone-ai-sdr",
+  "repository": "https://github.com/Akshat2430/undertone-ai-sdr",
+  "license": "MIT",
+  "keywords": ["ai-sdr", "cold-email", "outbound", "gtm", "sales", "localization", "cross-cultural"]
+}

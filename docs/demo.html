@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>undertone: one prospect, three cultures</title>
+<style>
+  :root {
+    --paper: #f5f1ea;
+    --card: #fffdf9;
+    --ink: #1f1c18;
+    --muted: #6b645a;
+    --rule: #ddd5c8;
+    --accent: #9a3b26;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Avenir Next", "Hiragino Sans", sans-serif;
+    padding: 64px 72px 56px;
+  }
+  header { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 40px; margin-bottom: 40px; }
+  .brand { font-family: "Iowan Old Style", Charter, serif; font-size: 22px; color: var(--accent); margin-bottom: 14px; }
+  h1 { font-family: "Iowan Old Style", Charter, serif; font-weight: 600; font-size: 58px; line-height: 1.05; letter-spacing: -0.01em; }
+  .lede { font-size: 19px; line-height: 1.5; color: var(--muted); max-width: 820px; margin-top: 16px; }
+  .stamp { text-align: right; font-size: 16px; line-height: 1.6; color: var(--muted); }
+  .stamp strong { color: var(--ink); font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1.18fr; gap: 24px; align-items: stretch; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; display: flex; flex-direction: column; }
+  .head { padding: 22px 26px 18px; border-bottom: 1px solid var(--rule); }
+  .market { font-family: "Iowan Old Style", Charter, serif; font-size: 30px; font-weight: 600; }
+  .meta { font-size: 15px; color: var(--muted); margin-top: 4px; }
+  .msg { flex: 1; padding: 22px 26px; font-family: Charter, "Iowan Old Style", serif; font-size: 17px; line-height: 1.55; white-space: pre-wrap; }
+  .msg.ja { font-family: "Hiragino Mincho ProN", "Hiragino Sans", serif; font-size: 15.5px; line-height: 1.75; }
+  .subject { font-family: "Avenir Next", sans-serif; font-size: 15px; color: var(--muted); margin-bottom: 12px; white-space: normal; }
+  .why { padding: 18px 26px 24px; border-top: 1px solid var(--rule); background: #faf6ef; border-radius: 0 0 6px 6px; }
+  .why h2 { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
+  .why ul { list-style: none; }
+  .why li { font-size: 15.5px; line-height: 1.45; padding-left: 16px; position: relative; margin-top: 5px; }
+  .why li::before { content: "–"; position: absolute; left: 0; color: var(--muted); }
+
+  footer { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; font-size: 16px; color: var(--muted); }
+  footer strong { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">undertone</div>
+    <h1>One prospect. Three cultures.</h1>
+    <p class="lede">The same verified research on Razorpay's head of People, written for India, the US and Japan.
+      What changes is not the language. It's what comes first, how proof is framed, and how direct the ask is.</p>
+  </div>
+  <div class="stamp"><strong>6 claims checked</strong> against their source pages<br>Attrition figures left out on purpose<br>Nothing sent</div>
+</header>
+
+<div class="grid">
+  <article class="card">
+    <div class="head"><div class="market">India</div><div class="meta">LinkedIn · startup segment</div></div>
+    <div class="msg">Hi [first name],
+
+I read your Darwinbox interview on culture and talent retention at Razorpay. With Razorpay describing itself as AI-first, I imagine getting teams to actually use the AI tools they've been given sits partly with People.
+
+I'm a BITS Pilani and INSEAD alum, now running an enterprise AI rollout across 30+ countries at CHAI, after Novo Nordisk in India, Denmark and the UK. I help find where adoption stalls by team and role.
+
+Would a short chat be useful to see if this is live for you?
+
+Best,
+Akshat</div>
+    <div class="why"><h2>What changed</h2><ul>
+      <li>Connection and credibility before the pitch</li>
+      <li>Indian proof first, global scale second</li>
+      <li>Soft, relationship-first ask; no meeting request</li>
+    </ul></div>
+  </article>
+
+  <article class="card">
+    <div class="head"><div class="market">United States</div><div class="meta">Email</div></div>
+    <div class="msg"><div class="subject">Subject: AI-first inside Razorpay, too?</div>Hi [first name],
+
+Razorpay calls itself AI-first. Running HR, you're probably the one who sees whether that holds inside the company, not just in the product.
+
+I work with companies whose AI tools are rolled out but not used. I find where adoption stalls by team and role, then redesign the rollout around how each team actually works. Right now I'm doing this at CHAI, across 30+ countries.
+
+Worth a 20-minute call to see whether adoption is a live issue for your teams?
+
+Best,
+Akshat Kharbanda</div>
+    <div class="why"><h2>What changed</h2><ul>
+      <li>Reason for writing in line one, no warm-up</li>
+      <li>Outcome before method, one number as proof</li>
+      <li>One specific ask, about 80 words</li>
+    </ul></div>
+  </article>
+
+  <article class="card">
+    <div class="head"><div class="market">Japan</div><div class="meta">Email · Japanese (keigo) · excerpt</div></div>
+    <div class="msg ja"><div class="subject">件名: AIツールの社内定着に関する情報提供のお願い</div>Razorpay [姓]様
+
+突然のご連絡失礼いたします。AI導入戦略と異文化間の組織戦略を専門としております、Akshat Kharbandaと申します。現在はCHAIのストラテジーコンサルタントとして、30か国以上にわたる企業向けAI導入に携わっております。
+
+貴社が「AIファースト」のプラットフォームを掲げていらっしゃることを拝見いたしました。社内でもAIツールが各チームの業務に定着しているかどうかは、人事部門にとってもご関心のある点ではないかと考え、ご連絡を差し上げました。
+
+もしご関心がございましたら、社内でご共有いただきやすい簡単な資料をお送りするか、短いお時間で情報提供の機会をいただけますと幸いです。
+
+ご多忙のところ恐縮ではございますが、ご検討のほど何卒よろしくお願い申し上げます。</div>
+    <div class="why"><h2>What changed</h2><ul>
+      <li>Formal opener and a full self-introduction first</li>
+      <li>Reason for writing framed as a suggestion</li>
+      <li>Offers material to share internally (nemawashi), not a meeting push</li>
+    </ul></div>
+  </article>
+</div>
+
+<footer>
+  <span><strong>Every fact is checked against its source by code, not by the model.</strong> Excluded claims never reach a draft.</span>
+  <span>github.com/Akshat2430/undertone-ai-sdr</span>
+</footer>
+</body>
+</html>

@@ -26,6 +26,18 @@ class ResearchResult(BaseModel):
     gaps: list[str] = Field(description="Things that were looked for but not found or not confirmable.")
 
 
+class Prospect(BaseModel):
+    company: str
+    domain: Optional[str]
+    person: Optional[str]
+    role: Optional[str]
+
+
+class ResearchFile(ResearchResult):
+    """research.json, written by the Claude Code skill after it researches an account."""
+    prospect: Prospect
+
+
 # Verification statuses, strongest first.
 VERIFIED = "verified"                    # our own fetch of the page contains the quote
 VERIFIED_FETCH = "verified_via_fetch"    # Anthropic's web_fetch copy of the page contains it

@@ -49,7 +49,9 @@ def render(run: dict, profiles: dict[str, dict]) -> str:
         f"# {p['company']}: outreach brief",
         "",
         f"{run['created']} · prospect: {p.get('person') or 'n/a'}{', ' + p['role'] if p.get('role') else ''} · "
-        f"model: {', '.join(run['usage']['models'])} · approx cost ${run['usage']['approx_cost_usd']:.2f}",
+        f"model: {', '.join(run['usage']['models'])} · " + (
+            f"approx cost ${run['usage']['approx_cost_usd']:.2f}" if run["usage"].get("approx_cost_usd") is not None
+            else "cost: inside your Claude Code session"),
         "",
         "> **Nothing here has been sent.** Review the draft, the claims and the compliance notes, then send it yourself.",
         "",

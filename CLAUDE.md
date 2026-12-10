@@ -3,6 +3,13 @@
 Project #2 of 3 in the GTM portfolio: outbound that's checked against its
 sources and adapted to each culture. See README.md for what it does.
 
+Two ways to run it, sharing one set of prompts:
+- **API path** (`run`, `redraft`): Claude through the Anthropic API.
+- **Keyless path** (`skills/undertone/SKILL.md` + `prompt`, `schema`, `verify`,
+  `finish`): the user's Claude Code session researches and drafts; these
+  commands never call the API. Prompts live in research.py / draft.py and are
+  printed by `prompt`, so the two paths can't drift apart.
+
 ## Rules that must not regress
 
 - Nothing is ever sent. The output is a brief for human review.
@@ -31,6 +38,15 @@ sources and adapted to each culture. See README.md for what it does.
 - The JP draft used `[last name]` although research had found the name. The
   prompt passes the role, not the found name. Open item: feed confirmed person
   claims into the PROSPECT block.
+- 2026-12-10, packaging for discoverability: the GitHub search showed that the
+  most-starred GTM repos are Claude Code skills/plugins. Renamed the repo to
+  undertone-ai-sdr (the "ai sdr" field is thin; "gtm" is crowded) and added the
+  plugin, a marketplace entry and the keyless path. `claude plugin validate .`
+  passes; it warns that CLAUDE.md isn't loaded as plugin context, which is
+  intended.
+- The Playwright MCP needs Google Chrome, which isn't installed. The README
+  images are rendered with the cached Playwright headless shell instead (see
+  docs/*.html).
 
 ## Credentials
 
